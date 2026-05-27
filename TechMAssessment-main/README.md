@@ -1,10 +1,11 @@
-# TechM ParaBank Assessment – UI Automation
+# TechM automationteststore Assessment – UI Automation
 
 ##  Project Overview
 
-This project automates the **Login functionality** of the ParaBank web application:
+This project automates the **Login functionality** of the automationteststore web application:
 
- https://parabank.parasoft.com/
+https://automationteststore.com/index.php?rt=account/login
+
 
 The framework is built using:
 
