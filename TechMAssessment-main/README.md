@@ -36,7 +36,7 @@ The framework follows best practices:
 ## Project Structure
 
 ```
-TechM_ParaBank_Assessment
+TechM_automationteststore_Assessment
 │
 ├── Features
 ├── StepDefinitions
@@ -68,7 +68,7 @@ Ensure the following are installed:
 
 ```
 git clone <your-repo-url>
-cd TechM_ParaBank_Assessment
+cd TechM_Assessment
 ```
 
 ---
